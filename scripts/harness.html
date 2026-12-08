@@ -1,0 +1,28 @@
+<!doctype html><html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sendr test frame</title><style>body{margin:0;background:#fff}/* Sendr Section-*.css, Nov 2026 */.custom-embed-container{width:100%;margin:0 auto;padding:1rem!important}.custom-html-wrapper{width:100%;max-width:1024px;margin:0 auto;overflow:hidden}#after{padding:24px;text-align:center;font:14px sans-serif;color:#888}</style></head>
+<body>
+<div class="custom-embed-container" id="customEmbed" style="background-color:#ffffff"><div style="padding:24px 16px 16px"></div>
+<div class="custom-html-wrapper"><iframe id="f" title="fragment" style="width:100%;border:0;overflow:hidden"></iframe></div></div>
+<div id="after">next Sendr section</div>
+<script type="application/json" id="data">__DATA__</script>
+<script>
+/* Replica of what Sendr's page bundle (Section-*.js, Nov 2026) does with a Custom Embed:
+   token values, html/head/body tags stripped, srcdoc + sandbox, forced preset font, 900px rule on phones. */
+const D=JSON.parse(document.getElementById('data').textContent);
+const html=D.code.replace(/\{\{(.*?)\}\}/g,(m,k)=>D.vals[k.trim()]??m).replace(/<\/?(?:html|head|body)\b[^>]*>/gi,'');
+const f=document.getElementById('f');
+const hasIframe=/<iframe\b/i.test(html);
+f.setAttribute('sandbox','allow-scripts allow-forms allow-popups allow-same-origin'+(hasIframe?' allow-presentation allow-popups-to-escape-sandbox allow-top-navigation-by-user-activation':''));
+f.srcdoc=`<!doctype html><html><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><style>
+html, body { width: 100%; margin: 0; padding: 0; }
+.custom-embed-content { width:100%; }
+.custom-embed-content > * { max-width:100%; }
+.custom-embed-content iframe,.custom-embed-content video,.custom-embed-content [class*="embed"],.custom-embed-content [class*="widget"]{display:block;margin-left:auto;margin-right:auto;max-width:100%;transition:none!important;transform:translateZ(0);will-change:height;}
+.custom-embed-content h1,.custom-embed-content h2,.custom-embed-content h3,.custom-embed-content h4{font-family:Satoshi !important;}
+.custom-embed-content,.custom-embed-content p,.custom-embed-content span,.custom-embed-content div,.custom-embed-content a,.custom-embed-content li,.custom-embed-content blockquote,.custom-embed-content button{font-family:Satoshi !important;}
+</style><script>
+function u(){var m=innerWidth<768;document.querySelectorAll('.custom-embed-content iframe').forEach(function(i){if(m){i.removeAttribute('height');i.style.height='900px'}else if(i.hasAttribute('height')){i.style.height=i.getAttribute('height')+'px'}})}
+addEventListener('load',u);addEventListener('resize',u);setTimeout(u,300);
+<\/script></head><body><div class="custom-embed-content">${html}</div></body></html>`;
+setInterval(()=>{try{const b=f.contentDocument.body,de=f.contentDocument.documentElement;const h=Math.max(de.scrollHeight,de.offsetHeight,b.scrollHeight,b.offsetHeight);f.style.height=(innerWidth<768?900:h)+'px'}catch(e){}},500);
+</script></body></html>

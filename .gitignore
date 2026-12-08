@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.DS_Store
+# Build-Ausgaben in Projektordnern
+videopages/
+sendr-embed.html
+seite.html
+kopieren.html
+test.html
+shot-*.png
+.phone-frame.html

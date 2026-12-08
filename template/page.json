@@ -1,0 +1,161 @@
+{
+ "name": "beispiel-gmbh-muster-ag",
+ "recipient": {
+  "firstname": "Julia",
+  "company": "Muster AG"
+ },
+ "meta": {
+  "title": "Für {{company}}: eine kurze Videobotschaft der Beispiel GmbH",
+  "description": "Ein kurzes Video und alles zum Nachlesen: wie Teams mit der Beispiel GmbH Angebote schneller fertig haben.",
+  "lang": "de"
+ },
+ "theme": {
+  "primary": "#1F6FEB",
+  "primary_text": "#FFFFFF",
+  "ink": "#0D1B2A",
+  "text": "#4A5568",
+  "bg": "#F7F8FA",
+  "hero_bg": "#FFFFFF",
+  "card": "#FFFFFF",
+  "dark": "#0D1B2A",
+  "icon_bg": "#E6F0FF",
+  "font": "Inter",
+  "font_source": "google",
+  "radius": 16,
+  "max_width": 1140
+ },
+ "sections": [
+  {
+   "type": "nav",
+   "logo": "data:image/svg+xml;charset=utf-8,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20width%3D%22220%22%20height%3D%2240%22%20viewBox%3D%220%200%20220%2040%22%3E%3Crect%20x%3D%220%22%20y%3D%226%22%20width%3D%2228%22%20height%3D%2228%22%20rx%3D%227%22%20fill%3D%22%231F6FEB%22/%3E%3Ctext%20x%3D%2240%22%20y%3D%2228%22%20font-family%3D%22Arial%2Csans-serif%22%20font-size%3D%2220%22%20font-weight%3D%22700%22%20fill%3D%22%230D1B2A%22%3EBeispiel%20GmbH%3C/text%3E%3C/svg%3E",
+   "logo_alt": "Beispiel GmbH",
+   "button": {
+    "label": "Termin vereinbaren",
+    "href": "https://example.com/termin"
+   }
+  },
+  {
+   "type": "hero",
+   "greeting": "Hallo {{firstname}},",
+   "headline": "Wie schafft Ihr Team bei **{{company}}** ein Angebot an einem Tag?",
+   "text": "Die Antwort zeigen wir Ihnen im Video. Alles Wichtige steht darunter noch einmal zum Nachlesen.",
+   "media": {
+    "kind": "video",
+    "placeholder": "Hier kommt das Video hin",
+    "sticky": "top-left"
+   },
+   "buttons": [
+    {
+     "label": "Termin vereinbaren",
+     "href": "https://example.com/termin"
+    },
+    {
+     "label": "Weiterlesen",
+     "href": "#idee",
+     "style": "ghost"
+    }
+   ],
+   "note": "30 Minuten, unverbindlich."
+  },
+  {
+   "type": "stats",
+   "id": "idee",
+   "headline": "Die Idee dahinter kommt aus dem Alltag im Vertrieb",
+   "text": "Angebote bestehen oft zu einem großen Teil aus Bausteinen, die es schon gibt. Genau dort setzt die Beispiel GmbH an.",
+   "items": [
+    {
+     "value": "1 Tag",
+     "label": "bis zum fertigen Angebot"
+    },
+    {
+     "value": "120+",
+     "label": "Teams im Einsatz"
+    },
+    {
+     "value": "4,9",
+     "label": "Bewertung"
+    }
+   ],
+   "note": "Beispielwerte"
+  },
+  {
+   "type": "features",
+   "id": "vorteile",
+   "headline": "Was das für Ihr Team bedeutet",
+   "text": "Alle arbeiten mit denselben Bausteinen. Und jeder sieht, wie weit ein Angebot ist.",
+   "card_title": "Mit der Beispiel GmbH können Sie",
+   "items": [
+    {
+     "icon": "🧩",
+     "text": "Angebote aus geprüften Bausteinen zusammenstellen,"
+    },
+    {
+     "icon": "👥",
+     "text": "gemeinsam im Team daran arbeiten,"
+    },
+    {
+     "icon": "✅",
+     "text": "und Freigaben mit einem Klick einholen."
+    }
+   ]
+  },
+  {
+   "type": "steps",
+   "id": "ablauf",
+   "headline": "Der Start ist einfach",
+   "cols": 3,
+   "items": [
+    {
+     "title": "Kurzes Gespräch",
+     "text": "Wir schauen gemeinsam, wie Angebote bei Ihnen heute entstehen."
+    },
+    {
+     "title": "Einrichtung",
+     "text": "Wir übernehmen Ihre Vorlagen und Bausteine."
+    },
+    {
+     "title": "Erstes Angebot",
+     "text": "Ihr Team erstellt das erste Angebot direkt mit uns zusammen."
+    }
+   ]
+  },
+  {
+   "type": "faq",
+   "headline": "Was Teams uns häufig fragen",
+   "items": [
+    {
+     "q": "Wie lange dauert die Einrichtung?",
+     "a": "In der Regel wenige Tage, je nachdem, wie viele Vorlagen es gibt."
+    },
+    {
+     "q": "Können wir unsere bestehenden Vorlagen weiter nutzen?",
+     "a": "Ja. Wir übernehmen sie und machen daraus Bausteine."
+    }
+   ]
+  },
+  {
+   "type": "cta",
+   "id": "termin",
+   "headline": "Passt das zu {{company}}?",
+   "text": "Am einfachsten klären wir das in einem kurzen Gespräch. Wir freuen uns, von Ihnen zu hören.\n\nHerzliche Grüße\nIhr Team der Beispiel GmbH",
+   "button": {
+    "label": "Termin vereinbaren",
+    "href": "https://example.com/termin"
+   }
+  },
+  {
+   "type": "footer",
+   "text": "© 2026 Beispiel GmbH (fiktives Beispiel)",
+   "links": [
+    {
+     "label": "Impressum",
+     "href": "https://example.com/impressum"
+    },
+    {
+     "label": "Datenschutz",
+     "href": "https://example.com/datenschutz"
+    }
+   ]
+  }
+ ]
+}
